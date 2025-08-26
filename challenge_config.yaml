@@ -22,7 +22,7 @@ leaderboard:
   - id: 1
     schema:
       {
-        "labels": ["ACC@0.5", "ACC@0.6 ", "ACC@0.7", "ACC@0.8", "ACC@0.9", "ACC@small", "ACC@medium", "ACC@large"],
+        "labels": ["ACC@0.5", "ACC@0.6", "ACC@0.7", "ACC@0.8", "ACC@0.9", "ACC@small", "ACC@medium", "ACC@large"],
         "default_order_by": "ACC@0.5",
         "metadata": {
           "ACC@0.5": {
@@ -89,6 +89,7 @@ challenge_phase_splits:
     is_leaderboard_order_descending: True
     show_execution_time: True
     show_leaderboard_by_latest_submission: True
+
 
 
 
